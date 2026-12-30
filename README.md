@@ -52,7 +52,7 @@ That gap is where we work. We are two people in Türkiye who sit down with a com
 
 **[Design studies](https://github.com/beratoprak/design-studies-showcase)** · A fashion house, a jewelry store and a bridal atelier, drawn to feel like the shop itself.
 
-More: [the admin panel behind the catalog](https://github.com/beratoprak/admin-panel-showcase), [a Shopify section](https://github.com/beratoprak/shopify-ecommerce-showcase) and [Epoche, a planner that works without a connection](https://github.com/beratoprak/chronoplan).
+More: [the admin panel behind the catalog](https://github.com/beratoprak/admin-panel-showcase) and [a Shopify section](https://github.com/beratoprak/shopify-ecommerce-showcase).
 
 Client code stays private. The showcases hold screens, notes and small samples.
 
