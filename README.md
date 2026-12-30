@@ -1,6 +1,6 @@
 <img src="images/banner.png" alt="Eskiz Studio. Every project starts as a sketch." width="100%">
 
-### Hi, I'm Bera. I design and build software for companies at Eskiz Studio.
+### Hi, I'm Bera. I design and build software for companies at [Eskiz Studio](https://eskizstudio.com.tr/en).
 
 Orders come in on WhatsApp. Stock lives in a spreadsheet. Prices are in somebody's head. It works, until that person takes a day off.
 
